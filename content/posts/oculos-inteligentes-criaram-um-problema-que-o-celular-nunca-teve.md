@@ -1,9 +1,8 @@
 +++
 draft = false
 title = "Óculos inteligentes criaram um problema que o celular nunca teve"
-date = "2026-11-03 15:54:00+00:00"
+date = "2026-11-03 16:01:00+00:00"
 description = "Com óculos inteligentes, quem é filmado nem percebe. Saiba por que a transparência deve recair sobre quem coleta, e não sobre quem é gravado."
-tags = [ "Privacidade" ]
 series = ""
 ShowToc = false
 TocOpen = false
@@ -12,6 +11,7 @@ noindex = false
 searchHidden = false
 hidden = false
 aliases = []
+tags = [ "Privacidade" ]
 +++
 
 Óculos inteligentes criaram um problema que o celular nunca teve: ninguém percebe que está sendo filmado. Quem grava com o celular faz um gesto. Levanta o aparelho, aponta e segura. Você pode não gostar, mas sabe o que está acontecendo.
