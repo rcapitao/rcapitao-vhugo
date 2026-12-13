@@ -109,8 +109,8 @@
 {{- if not $ogImageURL }}
   {{- with site.Params.ogImage }}
     {{- $ogImageURL = strings.TrimPrefix "/" . | absURL }}
-    {{- $ogImageWidth = 767 }}
-    {{- $ogImageHeight = 686 }}
+    {{- $ogImageWidth = 720 }}
+    {{- $ogImageHeight = 720 }}
     {{- $ogImageType = "image/jpeg" }}
   {{- end }}
 {{- end }}
